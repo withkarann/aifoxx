@@ -8,19 +8,7 @@
     "category": "new-tool",
     "points": 125,
     "date": "2026-11-19T16:34:04.000Z",
-    "age": "15d ago",
-    "score": 0
-  },
-  {
-    "id": "launch-hn-50381687",
-    "title": "Rivet (YC W23) – Scale and Orchestrate Agents on S3",
-    "url": "https://github.com/rivet-dev/rivet",
-    "domain": "github.com",
-    "source": "launch-hn",
-    "category": "new-tool",
-    "points": 123,
-    "date": "2026-11-05T17:17:42.000Z",
-    "age": "29d ago",
+    "age": "16d ago",
     "score": 0
   }
 ]
