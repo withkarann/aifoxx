@@ -52668,4 +52668,17 @@
       "Software"
     ]
   }
-]
+],
+    {
+      "id": "1027",
+      "name": "Biblillion",
+      "slug": "biblillion",
+      "category": "Education",
+      "subcategory": "Study Tools",
+      "description": "Biblillion is a pixel-art Bible trivia game with 1,301 questions. Answer five daily clues, save your climb, and journey from Hell to Heaven.",
+      "url": "https://biblillion.com/",
+      "tags": ["bible", "trivia", "quiz game", "christian", "daily challenge"],
+      "pricing": "Free",
+      "logo_url": "https://biblillion.com/favicon.ico",
+      "featured": false
+      }
