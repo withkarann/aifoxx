@@ -52668,4 +52668,16 @@
       "Software"
     ]
   }
+,
+  {
+    "name": "my type fyi",
+    "category": "Design",
+    "subcategory": "AI Portrait",
+    "description": "Take the free my type fyi quiz. Pick AI-generated adult portraits to discover the styles and traits you like.",
+    "url": "https://my-typefyi.org",
+    "tags": ["AI", "Portrait", "Quiz", "Design"],
+    "pricing": "Freemium",
+    "logo_url": "https://my-typefyi.org/brand/my-type-apple-touch.png",
+    "featured": false
+  }
 ]
