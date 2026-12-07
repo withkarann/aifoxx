@@ -52667,5 +52667,20 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "1027",
+    "name": "PasteQuill",
+    "slug": "pastequill",
+    "category": "Video",
+    "subcategory": "Subtitles & Captions",
+    "description": "Paste a YouTube, TikTok or Instagram link and get a clean transcript. Basic caption extraction is free with no sign-up, and Copy for ChatGPT sends it to your chat.",
+    "url": "https://pastequill.com/?utm_source=aifoxx_com&utm_medium=directory&utm_campaign=backlinks_202611",
+    "tags": ["transcription", "youtube", "tiktok", "instagram", "captions"],
+    "pricing": "Freemium",
+    "logo_url": "https://pastequill.com/favicon.ico",
+    "featured": false,
+    "status": "active"
   }
+
 ]
