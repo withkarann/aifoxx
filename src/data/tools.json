@@ -52667,5 +52667,33 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "994",
+    "name": "Spark to Wheels",
+    "slug": "spark-to-wheels",
+    "category": "Education",
+    "subcategory": "Interactive Learning",
+    "description": "Spark to Wheels is an interactive 3D learning platform that teaches how cars work through 32 hands-on lessons. Learners operate animated models of engines, turbochargers, gearboxes, brakes and suspension in real time.",
+    "url": "https://sparktowheels.com",
+    "tags": [
+      "education",
+      "automotive",
+      "3d",
+      "interactive learning",
+      "engineering"
+    ],
+    "pricing": "Freemium",
+    "featured": false,
+    "popular": false,
+    "status": "active",
+    "last_verified": "2026-12-07",
+    "access_methods": [
+      "Web App"
+    ],
+    "pricing_detail": {
+      "free_tier": "First 3 lessons free",
+      "paid_plans": "Full course as a one-time purchase"
+    }
   }
 ]
