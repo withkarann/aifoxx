@@ -1,60 +1,5 @@
 [
   {
-    "id": "import-ai-1796796529759-0",
-    "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-    "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-    "domain": "importai.substack.com",
-    "source": "import-ai",
-    "category": "new-tool",
-    "date": "2026-12-07T14:02:45.000Z",
-    "age": "1d ago",
-    "score": 3
-  },
-  {
-    "id": "lastweekinai-1796796530022-0",
-    "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
-    "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
-    "domain": "lastweekin.ai",
-    "source": "lastweekinai",
-    "category": "new-tool",
-    "date": "2026-12-01T09:59:52.000Z",
-    "age": "7d ago",
-    "score": 1
-  },
-  {
-    "id": "import-ai-1796796529759-1",
-    "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-    "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-    "domain": "importai.substack.com",
-    "source": "import-ai",
-    "category": "new-tool",
-    "date": "2026-11-30T13:31:36.000Z",
-    "age": "8d ago",
-    "score": 1
-  },
-  {
-    "id": "import-ai-1796796529759-2",
-    "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-    "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-    "domain": "importai.substack.com",
-    "source": "import-ai",
-    "category": "new-tool",
-    "date": "2026-11-23T14:11:17.000Z",
-    "age": "15d ago",
-    "score": 1
-  },
-  {
-    "id": "lastweekinai-1796796530022-1",
-    "title": "Last Week in AI #348 - IPO-Correction, new GPTs and Geminis, Nvidia’s Fate",
-    "url": "https://lastweekin.ai/p/last-week-in-ai-348-ipo-correction",
-    "domain": "lastweekin.ai",
-    "source": "lastweekinai",
-    "category": "new-tool",
-    "date": "2026-11-21T08:41:43.000Z",
-    "age": "17d ago",
-    "score": 1
-  },
-  {
     "id": "launch-hn-50562320",
     "title": "Onlook (YC W25) – An open-source developer tool for designers",
     "url": "https://github.com/onlook-dev/onlook/",
@@ -63,40 +8,7 @@
     "category": "new-tool",
     "points": 125,
     "date": "2026-11-19T16:34:04.000Z",
-    "age": "19d ago",
+    "age": "20d ago",
     "score": 0
-  },
-  {
-    "id": "import-ai-1796796529759-3",
-    "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-    "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-    "domain": "importai.substack.com",
-    "source": "import-ai",
-    "category": "new-tool",
-    "date": "2026-11-16T14:01:15.000Z",
-    "age": "22d ago",
-    "score": 1
-  },
-  {
-    "id": "lastweekinai-1796796530022-2",
-    "title": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
-    "url": "https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias",
-    "domain": "lastweekin.ai",
-    "source": "lastweekinai",
-    "category": "new-tool",
-    "date": "2026-11-11T14:21:42.000Z",
-    "age": "27d ago",
-    "score": 4
-  },
-  {
-    "id": "import-ai-1796796529759-4",
-    "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-    "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
-    "domain": "importai.substack.com",
-    "source": "import-ai",
-    "category": "new-tool",
-    "date": "2026-11-09T13:31:34.000Z",
-    "age": "29d ago",
-    "score": 1
   }
 ]
