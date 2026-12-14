@@ -52668,4 +52668,54 @@
       "Software"
     ]
   }
-]
+],
+{
+  "id": "1027",
+  "name": "Seed Audio 1.5",
+  "slug": "seed-audio-1-5",
+  "category": "Audio & Music",
+  "subcategory": "Music Generation",
+  "description": "Seed Audio 1.5 generates multi-speaker dialogue, ambience, sound effects, and background music from a single prompt, with six-minute stems, reference voices, and 30-language video dubbing.",
+  "url": "https://seedaudio15.com",
+  "tags": [
+    "ai audio generator",
+    "sound effects",
+    "dialogue generation",
+    "background music",
+    "video dubbing"
+  ],
+  "pricing": "Freemium",
+  "featured": false,
+  "status": "active",
+  "last_verified": "2026-12-03",
+  "access_methods": [
+    "Web App"
+  ],
+  "compliance": {
+    "soc2": null,
+    "iso27001": null,
+    "gdpr": null,
+    "hipaa": null
+  },
+  "data_storage": {
+    "region": null,
+    "trains_on_data": null,
+    "self_hostable": null
+  },
+  "pricing_detail": {
+    "free_tier": "Free tier available",
+    "paid_plans": null,
+    "api_cost": null
+  },
+  "use_cases": [
+    "Generating full-scene audio for videos from one prompt",
+    "Creating multi-speaker dialogue tracks",
+    "Adding ambience and sound effects to content",
+    "Dubbing videos into 30 languages",
+    "Producing multi-track stems for music and SFX"
+  ],
+  "not_good_for": [],
+  "industries": [],
+  "compliance_sources": {}
+}
+      ]
