@@ -52667,5 +52667,25 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "1027",
+    "name": "Qwen SVG",
+    "slug": "qwen-svg",
+    "category": "Design",
+    "subcategory": "Vector Graphics",
+    "description": "Qwen SVG converts images into clean, editable SVG vector graphics with AI, using free vector tracing or AI reconstruction for logos, illustrations and diagrams.",
+    "url": "https://qwensvg.org/",
+    "tags": [
+      "svg",
+      "vector graphics",
+      "image converter",
+      "design"
+    ],
+    "pricing": "Free",
+    "logo_url": "https://qwensvg.org/favicon.ico",
+    "featured": false,
+    "popular": false,
+    "status": "active"
   }
 ]
