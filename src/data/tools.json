@@ -52667,5 +52667,50 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "1027",
+    "name": "Muse AI Video",
+    "slug": "muse-ai-video",
+    "category": "Video",
+    "subcategory": "Video Generation",
+    "description": "Muse AI Video tracks Meta Muse Video updates and offers native-audio prompt guidance plus a multi-model workspace for AI video drafts.",
+    "url": "https://museaivideo.com/",
+    "tags": [
+      "Muse Video",
+      "AI video generation",
+      "video prompts",
+      "native audio",
+      "multi-model"
+    ],
+    "pricing": "Freemium",
+    "logo_url": "https://museaivideo.com/muse-ai-video-assets/apple-touch-icon.png?v=20260710-muse-cinematic",
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-18",
+    "access_methods": [
+      "Web App"
+    ],
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": null
+    },
+    "pricing_detail": {
+      "free_tier": null,
+      "paid_plans": "Plans start at $9.99/month",
+      "api_cost": null
+    },
+    "use_cases": [
+      "Exploring Meta Muse Video updates",
+      "Writing prompts that direct motion and native audio",
+      "Creating AI video drafts with clearly labeled available models"
+    ]
   }
 ]
