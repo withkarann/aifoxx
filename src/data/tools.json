@@ -52667,5 +52667,60 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-24",
+    "access_methods": [
+      "Web App"
+    ],
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "compliance_sources": {},
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": false
+    },
+    "id": "1031",
+    "name": "ThumbSpawn",
+    "slug": "thumbspawn",
+    "category": "Image Generation",
+    "subcategory": "Art Generation",
+    "description": "ThumbSpawn is a free Roblox thumbnail maker and local 160px mobile preview inspector that generates watermark-free 16:9 thumbnails and matching 512x512 icons with 3 free starter renders.",
+    "url": "https://thumbspawn.com/",
+    "tags": [
+      "roblox thumbnail",
+      "thumbnail maker",
+      "mobile preview",
+      "game icons",
+      "game art"
+    ],
+    "pricing": "Freemium",
+    "pricing_detail": {
+      "free_tier": "Local 160px inspection with zero signup; 3 free starter renders with a free account",
+      "paid_plans": "Paid credit packs for extra generations",
+      "api_cost": null
+    },
+    "use_cases": [
+      "Roblox game page thumbnails before publishing",
+      "Checking 160px mobile feed and phone shelf readability",
+      "Matching 512x512 game icons from the same references",
+      "Seasonal event art with watermark-free 16:9 output"
+    ],
+    "not_good_for": [
+      "Roblox Studio plugin workflows or fetching Roblox URLs",
+      "Guaranteeing click-through rate or ranking on the platform"
+    ],
+    "industries": [
+      "Gaming",
+      "Design",
+      "Creator Economy"
+    ]
   }
 ]
