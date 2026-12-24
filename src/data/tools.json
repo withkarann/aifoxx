@@ -52667,5 +52667,63 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "1027",
+    "name": "Fish Voice",
+    "slug": "fish-voice",
+    "category": "Audio & Music",
+    "subcategory": "Text-to-Speech",
+    "description": "Fish Voice is a browser AI voice studio for expressive multilingual text-to-speech, prompt voice design, and consent-first private cloning. 300+ voices; free 120-character test render.",
+    "url": "https://fishvoices.com",
+    "logo_url": "https://fishvoices.com/logo.png",
+    "tags": [
+      "text-to-speech",
+      "ai voice generator",
+      "multilingual tts",
+      "voice design",
+      "voice cloning",
+      "expressive speech",
+      "voiceover",
+      "browser audio studio"
+    ],
+    "pricing": "Freemium",
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-24",
+    "access_methods": [
+      "Web App"
+    ],
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": null
+    },
+    "pricing_detail": {
+      "free_tier": "Explore the browser studio and voice previews; new accounts receive welcome credits and a 120-character test render.",
+      "paid_plans": "Monthly Basic $9.9 for 80,000 TTS characters and 800 voice credits, Pro $29.9 for 350,000 characters and 3,500 credits, Enterprise $49.9 for 800,000 characters and 8,000 credits. Paid plans allow up to 1,000 characters per conversion and list 50% annual savings. Prepaid credit packs start at $9.9.",
+      "api_cost": null
+    },
+    "use_cases": [
+      "Narrating YouTube, TikTok, and Shorts videos with expressive multilingual AI voices",
+      "Creating audiobooks, fiction narration, podcast intros, and e-learning modules from editable scripts",
+      "Designing original synthetic speakers for game characters, ads, and product voice prototypes",
+      "Building consent-based private voice models for consistent brand or instructor narration"
+    ],
+    "not_good_for": [
+      "Publishing long-form audio on an unlimited free tier, because the free test render is capped at 120 characters",
+      "Cloning or imitating a voice without explicit permission from the voice owner"
+    ],
+    "industries": [
+      "Media & Entertainment",
+      "Education",
+      "Marketing"
+    ]
   }
 ]
