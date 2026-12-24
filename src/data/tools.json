@@ -52667,5 +52667,57 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "1027",
+    "name": "Grid Maker",
+    "slug": "grid-maker",
+    "category": "Design",
+    "subcategory": "Graphic Design",
+    "description": "Grid Maker is a free browser-based tool that overlays a precise drawing grid on any reference photo, with custom rows, columns, line color and opacity, and PNG or JPG export.",
+    "url": "https://gridmakering.com/",
+    "tags": [
+      "drawing grid",
+      "grid overlay",
+      "reference photo",
+      "art education",
+      "photo tool"
+    ],
+    "pricing": "Free",
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-24",
+    "access_methods": [
+      "Web App"
+    ],
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": null
+    },
+    "pricing_detail": {
+      "free_tier": "Free to use in the browser, no sign-up required, all grid styles and exports included",
+      "paid_plans": null,
+      "api_cost": null
+    },
+    "use_cases": [
+      "Copying a reference photo with accurate proportions",
+      "Art class exercises and teaching grids",
+      "Preparing gridded photos for printing or tracing"
+    ],
+    "not_good_for": [
+      "AI image generation"
+    ],
+    "industries": [
+      "Education",
+      "Art"
+    ],
+    "compliance_sources": {}
   }
 ]
