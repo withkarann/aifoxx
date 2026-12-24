@@ -52667,5 +52667,59 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "1029",
+    "name": "Spritemo",
+    "slug": "spritemo",
+    "category": "Image Generation",
+    "subcategory": "Art Generation",
+    "description": "Spritemo (https://spritemo.com/) is a browser-based AI 2D sprite sheet generator and game animation studio that turns text prompts or character art into frame-consistent walk, idle, jump, and attack sprite sheets for Unity, Godot, GameMaker, Phaser, and Unreal Paper2D.",
+    "url": "https://spritemo.com/",
+    "tags": [
+      "sprite sheet",
+      "2d animation",
+      "pixel art",
+      "game assets",
+      "unity",
+      "godot"
+    ],
+    "pricing": "Freemium",
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-24",
+    "access_methods": [
+      "Web App"
+    ],
+    "pricing_detail": {
+      "free_tier": "Live demo with no sign-up plus complimentary sign-up credits to test sprite-sheet generation.",
+      "paid_plans": "Annual Starter $9.9 / Pro $19.9 / Studio $44.9; monthly Starter $19.8 / Pro $39.8 / Studio $89.8; pay-once credit packs.",
+      "api_cost": "Custom motion generation costs 20 credits per run; failed jobs refund automatically."
+    },
+    "use_cases": [
+      "Indie 2D game character prototyping in the browser",
+      "48-hour game jam walk, idle, jump and attack sheets",
+      "NPC and enemy sprite sheets for Unity and Godot"
+    ],
+    "not_good_for": [
+      "3D character pipelines or cinematic video generation",
+      "Teams that need only photoreal stock photography"
+    ],
+    "industries": [
+      "Gaming",
+      "Software"
+    ],
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "compliance_sources": {},
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": null
+    }
   }
 ]
