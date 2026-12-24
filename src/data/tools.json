@@ -52667,5 +52667,63 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "1027",
+    "name": "Fine Voice",
+    "slug": "fine-voice",
+    "category": "Audio & Music",
+    "subcategory": "Text-to-Speech",
+    "description": "Fine Voice is a browser AI voice studio for multilingual text-to-speech, consent-based voice cloning, speech-to-speech conversion, AI noise removal, and vocal enhancement. Free demo: 120 characters.",
+    "url": "https://finevoice.org",
+    "logo_url": "https://finevoice.org/logo.png",
+    "tags": [
+      "text-to-speech",
+      "voice cloning",
+      "speech-to-speech",
+      "ai voice",
+      "voiceover",
+      "multilingual tts",
+      "audio enhancement",
+      "noise removal"
+    ],
+    "pricing": "Freemium",
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-24",
+    "access_methods": [
+      "Web App"
+    ],
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": null
+    },
+    "pricing_detail": {
+      "free_tier": "Browser demo allows 120 characters per conversion; signing up adds welcome credits.",
+      "paid_plans": "Monthly Basic $9.9 for 80,000 characters and 800 credits, Pro $29.9 for 350,000 characters and 3,500 credits, Enterprise $49.9 for 800,000 characters and 8,000 credits. Paid plans allow up to 1,000 characters per conversion and save 50% annually. One-time credit packs start at $9.9.",
+      "api_cost": null
+    },
+    "use_cases": [
+      "Narrating YouTube and TikTok videos, Shorts, and social reels with multilingual AI voices",
+      "Producing voiceovers for localized product explainers, e-learning courses, and audiobooks",
+      "Cleaning raw podcast recordings with AI noise removal and vocal clarity enhancement",
+      "Prototyping consent-based character voices for indie games and animations"
+    ],
+    "not_good_for": [
+      "Anyone needing unlimited free long-form renders, as the browser demo caps each conversion at 120 characters",
+      "Cloning a voice without explicit permission to use the reference audio"
+    ],
+    "industries": [
+      "Media & Entertainment",
+      "Education",
+      "Marketing"
+    ]
   }
 ]
