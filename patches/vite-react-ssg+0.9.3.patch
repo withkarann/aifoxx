@@ -1,0 +1,61 @@
+diff --git a/node_modules/vite-react-ssg/dist/index.mjs b/node_modules/vite-react-ssg/dist/index.mjs
+index 5bdff5b..aece94d 100644
+--- a/node_modules/vite-react-ssg/dist/index.mjs
++++ b/node_modules/vite-react-ssg/dist/index.mjs
+@@ -52,11 +52,22 @@ function ViteReactSSG(routerOptions, fn, options = {}) {
+   const { v7_startTransition = true, ...routerFeature } = routerOptions.future ?? {};
+   async function createRoot(client = false, routePath) {
+     const createRouter = routerOptions.customCreateRouter ?? createBrowserRouter;
++    const dataRoutes = client ? convertRoutesToDataRoutes(
++      routerOptions.routes,
++      transformStaticLoaderRoute
++    ) : void 0;
++    const published = client ? window.__staticRouterHydrationData : void 0;
++    if (published) {
++      // A route published without data still needs an entry here. Without one,
++      // react-router 7 starts empty and the page is shown twice.
++      const loaderData = published.loaderData ??= {};
++      for (const { route } of matchRoutes(dataRoutes, window.location, BASE_URL) ?? []) {
++        if (!(route.id in loaderData))
++          loaderData[route.id] = void 0;
++      }
++    }
+     const browserRouter = client ? createRouter(
+-      convertRoutesToDataRoutes(
+-        routerOptions.routes,
+-        transformStaticLoaderRoute
+-      ),
++      dataRoutes,
+       { basename: BASE_URL, future: routerFeature }
+     ) : void 0;
+     const appRenderCallbacks = [];
+diff --git a/node_modules/vite-react-ssg/dist/shared/vite-react-ssg.nfRPjkkY.mjs b/node_modules/vite-react-ssg/dist/shared/vite-react-ssg.nfRPjkkY.mjs
+index 0073a52..70a5e65 100644
+--- a/node_modules/vite-react-ssg/dist/shared/vite-react-ssg.nfRPjkkY.mjs
++++ b/node_modules/vite-react-ssg/dist/shared/vite-react-ssg.nfRPjkkY.mjs
+@@ -487,7 +487,7 @@ class RemixAdapter {
+     const styleCollector = getStyleCollector ? await getStyleCollector() : null;
+     const helmetContext = {};
+     let routerContext = null;
+-    const { StaticRouterProvider, createStaticHandler, createStaticRouter } = await import('react-router-dom/server.js');
++    const { StaticRouterProvider, createStaticHandler, createStaticRouter } = await import('react-router-dom');
+     const { dataRoutes, query } = createStaticHandler([...routes], { basename: base });
+     const _context = await query(request);
+     if (_context instanceof Response)
+@@ -551,7 +551,6 @@ async function callRouteLoader({
+   request,
+   routeId
+ }) {
+-  const { json } = await import('react-router-dom');
+   const result = await loader({
+     request: stripDataParam(stripIndexParam(request)),
+     params
+@@ -561,7 +560,7 @@ async function callRouteLoader({
+       `You defined a loader for route "${routeId}" but didn't return anything from your \`loader\` function. Please return a value or \`null\`.`
+     );
+   }
+-  return isResponse(result) ? result : json(result);
++  return isResponse(result) ? result : Response.json(result);
+ }
+ function isResponse(value) {
+   return value != null && typeof value.status === "number" && typeof value.statusText === "string" && typeof value.headers === "object" && typeof value.body !== "undefined";

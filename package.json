@@ -25,12 +25,16 @@
     "check": "npm run typecheck && npm run lint && npm run test && npm run validate && npm run build",
     "prepare": "husky",
     "validate": "node scripts/validate-tools.mjs",
-    "indexnow": "node scripts/indexnow-submit.mjs"
+    "indexnow": "node scripts/indexnow-submit.mjs",
+    "postinstall": "patch-package --error-on-fail"
   },
   "overrides": {
     "esbuild": "^0.28.1",
     "brace-expansion": "^5.0.9",
-    "postcss-selector-parser": "^6.1.6"
+    "postcss-selector-parser": "^6.1.6",
+    "vite-react-ssg": {
+      "react-router-dom": "$react-router-dom"
+    }
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.3.0",
@@ -83,7 +87,7 @@
     "react-hook-form": "^7.89.0",
     "react-i18next": "^17.0.15",
     "react-resizable-panels": "^2.1.9",
-    "react-router-dom": "^6.30.4",
+    "react-router-dom": "^7.18.8",
     "recharts": "^2.15.4",
     "sonner": "^1.7.4",
     "tailwind-merge": "^3.7.0",
@@ -110,6 +114,7 @@
     "happy-dom": "^21.0.4",
     "husky": "^9.1.7",
     "jsdom": "^30.1.1",
+    "patch-package": "^8.0.1",
     "postcss": "^8.5.28",
     "sharp": "^0.35.5",
     "tailwindcss": "^3.4.19",
