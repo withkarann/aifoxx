@@ -47,7 +47,9 @@
       "name": "FedRAMP",
       "held": false,
       "proof_quote": "",
-      "source": "No FedRAMP authorization found on trust center or any vendor page."
+      "source": "",
+      "source_urls": [],
+      "source_note": "No FedRAMP authorization found on trust center any vendor page."
     }
   ],
   "privacy": {

@@ -59,13 +59,17 @@
       "name": "HIPAA",
       "held": false,
       "proof_quote": "",
-      "source": "Not mentioned on vendor's own trust center or security pages as of 2026-06-27."
+      "source": "",
+      "source_urls": [],
+      "source_note": "Not mentioned on vendor's own trust center security pages as of 2026-06-27."
     },
     {
       "name": "FedRAMP",
       "held": false,
       "proof_quote": "",
-      "source": "Appeared in a third-party summary but not confirmed on Kahoot's own trust center pages. Not included in vendor's self-disclosed certifications."
+      "source": "",
+      "source_urls": [],
+      "source_note": "Appeared in a third-party summary but not confirmed on Kahoot's own trust center pages. Not included in vendor's self-disclosed certifications."
     }
   ],
   "privacy": {

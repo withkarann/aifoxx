@@ -11,19 +11,25 @@
       "name": "SOC 2",
       "held": false,
       "proof_quote": "",
-      "source": "No mention anywhere on alphasimplex.com or in any search results. Not disclosed."
+      "source": "",
+      "source_urls": [],
+      "source_note": "No mention anywhere on alphasimplex.com in any search results. Not disclosed."
     },
     {
       "name": "ISO 27001",
       "held": false,
       "proof_quote": "",
-      "source": "No mention anywhere on alphasimplex.com or in any search results. Not disclosed."
+      "source": "",
+      "source_urls": [],
+      "source_note": "No mention anywhere on alphasimplex.com in any search results. Not disclosed."
     },
     {
       "name": "HIPAA",
       "held": false,
       "proof_quote": "",
-      "source": "Not applicable; AlphaSimplex is a financial firm, not a healthcare entity."
+      "source": "",
+      "source_urls": [],
+      "source_note": "Not applicable AlphaSimplex is a financial firm not a healthcare entity."
     },
     {
       "name": "SEC Registered Investment Adviser",

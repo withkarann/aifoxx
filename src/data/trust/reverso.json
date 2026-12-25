@@ -23,7 +23,9 @@
       "name": "SOC 2",
       "held": false,
       "proof_quote": "Referenced in third-party reviews and comparison articles (e.g., 'they meet very high standards in terms of data security (GDPR, ISO 27001, SOC2)') but no direct attestation report or quote confirmed on a vendor-owned domain.",
-      "source": "https://www.adverbum.com/post/best-secure-ai-translation-tools-for-confidential-enterprise-content-6 (third-party, not vendor-owned)"
+      "source": "https://www.adverbum.com/post/best-secure-ai-translation-tools-for-confidential-enterprise-content-6",
+      "source_urls": [],
+      "source_note": "third-party not vendor-owned"
     },
     {
       "name": "HIPAA",

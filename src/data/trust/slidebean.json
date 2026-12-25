@@ -11,7 +11,9 @@
       "name": "SOC 2",
       "held": false,
       "proof_quote": "No SOC 2 claim appears anywhere on Slidebean's own domain (no /security or /trust page exists; https://slidebean.com/security returns HTTP 404). Third-party tool-aggregator pages assert 'GDPR and SOC 2 compliance' and 'AES-256 encryption', but these are not verifiable on the vendor's own site.",
-      "source": "https://slidebean.com/security (404) / https://slidebean.com/privacy"
+      "source": "https://slidebean.com/security",
+      "source_urls": ["https://slidebean.com/privacy"],
+      "source_note": "404) /"
     },
     {
       "name": "ISO 27001",

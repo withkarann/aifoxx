@@ -47,7 +47,9 @@
       "name": "HIPAA",
       "held": false,
       "proof_quote": "",
-      "source": "Not mentioned on https://www.workable.com/security or any vendor page. Workable is an HR/recruiting platform and does not process protected health information."
+      "source": "https://www.workable.com/security",
+      "source_urls": [],
+      "source_note": "Not mentioned on any vendor page. Workable is an HR/recruiting platform does not process protected health information."
     },
     {
       "name": "EU AI Act Compliance",

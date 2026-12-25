@@ -47,13 +47,17 @@
       "name": "ISO 27001",
       "held": false,
       "proof_quote": "",
-      "source": "Not mentioned in trust center, help documentation, SEC filings, or web searches reviewed. Cannot confirm this certification is held."
+      "source": "",
+      "source_urls": [],
+      "source_note": "Not mentioned in trust center help documentation SEC filings web searches reviewed. Cannot confirm this certification is held."
     },
     {
       "name": "HIPAA",
       "held": false,
       "proof_quote": "",
-      "source": "Not mentioned in any public documentation. Product handles financial and expense data, not protected health information (PHI). HIPAA not applicable to core use case."
+      "source": "",
+      "source_urls": [],
+      "source_note": "Not mentioned in any public documentation. Product handles financial expense data not protected health information (PHI). HIPAA not applicable to core use case."
     }
   ],
   "privacy": {
