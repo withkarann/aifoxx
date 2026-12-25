@@ -6,6 +6,11 @@ body:
   - type: markdown
     attributes:
       value: |
+        **Tool reviews are paused until January 2027.** We are a small team and
+        have more submissions than we can review properly right now, so new
+        ones are closed until then. Anything already sent stays open and in
+        line. Happy holidays!
+
         Thanks for suggesting a tool.
 
         AIFOXX is a trust-first directory: every listing carries pricing,

@@ -1,3 +1,6 @@
+> **Adding a tool?** Tool reviews are paused until January 2027. New tools are closed until then.
+> Anything already sent stays open and in line. Happy holidays!
+
 ## What
 
 Brief description of the change.

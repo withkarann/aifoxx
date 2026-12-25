@@ -123,6 +123,14 @@ export default function SubmitPage() {
       <p className="font-mono text-sm text-text-secondary mt-3">
         {brandName} is open source. Add tools by editing a JSON file and opening a Pull Request.
       </p>
+      <div role="note" className="mt-6 bg-bg-elevated border border-accent-green/30 rounded-[6px] p-5">
+        <h2 className="font-display font-black text-text-primary">REVIEWS ARE PAUSED UNTIL JANUARY 2027</h2>
+        <p className="font-mono text-sm text-text-secondary mt-2">
+          We are a small team and have more submissions than we can review properly right now.
+          Anything already sent stays open and in line, so there is no need to send it again.
+          Happy holidays!
+        </p>
+      </div>
 
       {/* Steps */}
       <h2 className="font-mono text-xs text-text-muted tracking-widest mt-10 mb-4">// CONTRIBUTION STEPS</h2>
