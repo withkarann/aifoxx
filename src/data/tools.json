@@ -52668,4 +52668,26 @@
       "Software"
     ]
   }
-]
+,
+  {
+    "id": "1027",
+    "name": "CADCraft",
+    "slug": "cadcraft",
+    "category": "Design",
+    "subcategory": "CAD & Drafting",
+    "description": "Free, open-source 2D CAD for people and AI agents: AutoCAD-style drafting in the browser or on the desktop, plus an MCP server, JSON control channel and headless CLI so scripts and AI agents can create and inspect drawings.",
+    "url": "https://cadcraft.org",
+    "tags": ["cad", "2d drafting", "autocad alternative", "open source", "mcp", "ai agents", "dwg", "dxf"],
+    "pricing": "Open Source",
+    "featured": false,
+    "popular": false,
+    "status": "active",
+    "last_verified": "2026-12-15",
+    "access_methods": ["Web App", "Desktop App", "CLI", "API"],
+    "compliance": {"soc2": false, "iso27001": false, "gdpr": false, "hipaa": false},
+    "data_storage": {"region": null, "trains_on_data": false, "self_hostable": true},
+    "pricing_detail": {"free_tier": "Fully free and open source (Apache-2.0), no paid tier", "paid_plans": "None", "api_cost": "No cost; MCP server and CLI ship with the app"},
+    "use_cases": ["2D drafting and technical drawing", "Generating CAD drawings from an AI agent or script", "Opening and converting DWG/DXF files", "Exporting drawings to PDF, SVG and PNG"],
+    "not_good_for": ["3D modelling", "Parametric assemblies"],
+    "industries": ["Architecture", "Engineering", "Manufacturing", "Software"]
+  }]
