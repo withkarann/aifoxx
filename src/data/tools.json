@@ -52667,5 +52667,52 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "1027",
+    "name": "Muart API",
+    "slug": "muart-api",
+    "category": "Coding",
+    "subcategory": "API Development",
+    "description": "Muart API (https://muart.ai/) is a unified multimodal AI media API gateway and stateless remote MCP server giving developers and AI agents one API key for flagship image, video, audio, and 3D models.",
+    "url": "https://muart.ai/",
+    "tags": [
+      "ai api gateway",
+      "remote mcp",
+      "image generation api",
+      "video generation api",
+      "audio ai api",
+      "pay as you go"
+    ],
+    "pricing": "Freemium",
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-24",
+    "access_methods": [
+      "Web App",
+      "API"
+    ],
+    "pricing_detail": {
+      "free_tier": "10 free credits after email verification, no credit card, credits never expire, $0 on failed calls, browser playground.",
+      "paid_plans": "Pay-as-you-go packs: Creator $10/1,000 credits; Studio $50/5,100; Scale $200/20,600. No monthly fee.",
+      "api_cost": "Published per-image, per-second, and per-request rates; failed runs cost $0."
+    },
+    "use_cases": [
+      "AI coding agents generating images, video, and audio via remote MCP at https://muart.ai/mcp",
+      "SaaS apps embedding generation behind one vendor-neutral API key",
+      "n8n or Make automation and studio batch media pipelines"
+    ],
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "compliance_sources": {},
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": null
+    }
   }
 ]
