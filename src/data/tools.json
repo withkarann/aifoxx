@@ -52667,5 +52667,60 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-24",
+    "access_methods": [
+      "Web App"
+    ],
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "compliance_sources": {},
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": false
+    },
+    "id": "1032",
+    "name": "CiteRepair",
+    "slug": "citerepair",
+    "category": "Marketing",
+    "subcategory": "SEO",
+    "description": "CiteRepair is a free AI search visibility checker that shows whether ChatGPT Search, Gemini, and Google AI Overviews name or link your site, then drafts a publish-ready fix file.",
+    "url": "https://citerepair.com/",
+    "tags": [
+      "seo",
+      "geo",
+      "ai search visibility",
+      "chatgpt",
+      "gemini",
+      "google ai overviews"
+    ],
+    "pricing": "Freemium",
+    "pricing_detail": {
+      "free_tier": "No account. Unlimited site-read checks. 5 buyer questions per day while free checks last.",
+      "paid_plans": "Starter $29/month; Team $79/month",
+      "api_cost": null
+    },
+    "use_cases": [
+      "Check whether ChatGPT Search, Gemini, and Google AI Overviews name a SaaS site",
+      "Read full AI answers side by side with cited source pages",
+      "Generate a publish-ready llms.txt, JSON-LD, or page outline to close citation gaps",
+      "Rerun the same buyer questions after a page edit and compare answers"
+    ],
+    "not_good_for": [
+      "Inventing missing prices, authors, or dates in generated files",
+      "Guaranteeing a listing in ChatGPT, Gemini, or Google AI Overviews"
+    ],
+    "industries": [
+      "Software",
+      "Marketing"
+    ]
   }
 ]
