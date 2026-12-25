@@ -1,3 +1,6 @@
+> **Adding a tool?** Tool reviews are paused until January 2027. You can still open this pull request.
+> It will stay open and in line, and we will reply in 2027. Happy holidays!
+
 ## What
 
 Brief description of the change.
