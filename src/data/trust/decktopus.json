@@ -11,7 +11,9 @@
       "name": "SOC 2",
       "held": false,
       "proof_quote": "No SOC 2 report, attestation, or claim is published on any decktopus.com property. A third-party aggregator (Nudge Security) lists Decktopus as 'SOC 2 Compliant', but this is automated/inferred data with no vendor-domain proof, so it cannot be treated as held.",
-      "source": "https://www.decktopus.com/privacy (no mention); third-party only: https://security-profiles.nudgesecurity.com/app/decktopus-com"
+      "source": "https://www.decktopus.com/privacy",
+      "source_urls": ["https://security-profiles.nudgesecurity.com/app/decktopus-com"],
+      "source_note": "no mention) third-party only:"
     },
     {
       "name": "ISO 27001",

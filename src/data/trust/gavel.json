@@ -23,7 +23,9 @@
       "name": "HIPAA",
       "held": false,
       "proof_quote": "Homepage states 'SOC 2 and HIPAA-compliant databases' but the privacy policy explicitly states Gavel does not knowingly collect protected health information (PHI). No BAA offering found, no HIPAA certification page. The 'HIPAA-compliant' claim appears to reference AWS infrastructure eligibility, not a Gavel-level HIPAA program.",
-      "source": "https://www.gavel.io/ and https://www.gavel.io/privacy"
+      "source": "https://www.gavel.io/",
+      "source_urls": ["https://www.gavel.io/privacy"],
+      "source_note": "privacy"
     },
     {
       "name": "ISO 27001",
