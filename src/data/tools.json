@@ -52667,5 +52667,60 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-24",
+    "access_methods": [
+      "Web App"
+    ],
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "compliance_sources": {},
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": false
+    },
+    "id": "1027",
+    "name": "PoseLoop",
+    "slug": "poseloop",
+    "category": "Video",
+    "subcategory": "Video Generation",
+    "description": "PoseLoop is a browser AI motion-transfer studio that recasts a reference clip onto one character photo as beat-synced 9:16 video with original audio, templates, and a free starter tier.",
+    "url": "https://poseloop.app/",
+    "tags": [
+      "motion transfer",
+      "character animation",
+      "short-form video",
+      "tiktok",
+      "image to video"
+    ],
+    "pricing": "Freemium",
+    "pricing_detail": {
+      "free_tier": "Free starter tier to test motion templates and preview character recasting",
+      "paid_plans": "Paid plans for higher volume and longer clips",
+      "api_cost": null
+    },
+    "use_cases": [
+      "Short-form TikTok, Reels and Shorts trend recreation",
+      "Animating brand mascots and original characters",
+      "Creator choreography and comedy skits without mocap rigs",
+      "Rapid social media ad creative testing"
+    ],
+    "not_good_for": [
+      "Film-grade motion-capture pipelines or long-form narrative",
+      "Offline generation with no internet connection"
+    ],
+    "industries": [
+      "Media",
+      "Marketing",
+      "Creator Economy"
+    ]
   }
 ]
