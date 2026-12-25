@@ -2,7 +2,6 @@ import { describe, it, expect } from "vitest";
 // This lint lives with the data scripts; the test rides along in src/ so vitest
 // picks it up. It protects the promise that every trust report reads as
 // customer-facing copy.
-// @ts-expect-error -- plain .mjs module, no types
 import { GUARD_RE, AUDIT_RE, findEditorialVoice, findBannedDashes } from "../../scripts/editorial-voice.mjs";
 
 describe("editorial-voice GUARD_RE", () => {
