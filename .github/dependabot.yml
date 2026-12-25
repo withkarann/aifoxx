@@ -12,7 +12,7 @@ updates:
     labels:
       - "dependencies"
     groups:
-      # Patch + minor → one PR, auto-merged by auto-merge-dependabot.yml.
+      # Patch + minor: one PR, merged by the maintainer.
       non-breaking:
         update-types:
           - "minor"
@@ -29,8 +29,8 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "react-dom"
         update-types: ["version-update:semver-major"]
-      # React Router 7 is unreachable while vite-react-ssg requires the 6 line
-      # (peer range "^6.14.1"). Revisit when vite-react-ssg supports 7.
+      # React Router 7 runs with the change in patches/, which was made for that
+      # version. Move to the next major together with that change.
       - dependency-name: "react-router-dom"
         update-types: ["version-update:semver-major"]
       - dependency-name: "react-router"

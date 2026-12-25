@@ -55,7 +55,7 @@ function trainsOnData(report: TrustReport): boolean | null {
 /** Ordered marquee certs for the title tag and social description. */
 function marqueeCerts(held: Set<string>): string[] {
   const order = ["soc2", "iso27001", "iso42001", "gdpr", "hipaa", "pci", "fedramp"];
-  const labelByKey = new Map(CANONICAL_CERTS.map((c) => [c.key, c.label]));
+  const labelByKey = new Map<string, string>(CANONICAL_CERTS.map((c) => [c.key, c.label]));
   return order.filter((k) => held.has(k)).map((k) => labelByKey.get(k) || k);
 }
 
@@ -220,7 +220,7 @@ export default function TrustReportPage() {
   // strictly from the verified report data.
   const faq: { q: string; a: string }[] = [];
   const certAnswer = (key: string, label: string) => {
-    const confirmed = held.has(key);
+    const confirmed = (held as Set<string>).has(key);
     const cert = (report.certifications || []).find(
       (c) => isHeld(c) && CANONICAL_CERTS.find((cc) => cc.key === key)?.match(c.name)
     );

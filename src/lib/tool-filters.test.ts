@@ -56,7 +56,7 @@ describe("getAvailablePricingOptions", () => {
   });
 
   it("ignores blank pricing values", () => {
-    const tools = [makeTool({ pricing: "Free" }), makeTool({ pricing: "   " })];
+    const tools = [makeTool({ pricing: "Free" }), makeTool({ pricing: "   " as Tool["pricing"] })];
 
     expect(getAvailablePricingOptions(tools)).toEqual(["Free"]);
   });
