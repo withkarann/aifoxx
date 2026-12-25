@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.11](https://github.com/withkarann/aifoxx/compare/v1.2.10...v1.2.11) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update packages with known security advisories ([#589](https://github.com/withkarann/aifoxx/issues/589)) ([f139f78](https://github.com/withkarann/aifoxx/commit/f139f7819a125e27bd695f7bab9bab848fa742fe))
+* restore 128 trust reports that showed an error instead of the report ([#590](https://github.com/withkarann/aifoxx/issues/590)) ([2de2ad3](https://github.com/withkarann/aifoxx/commit/2de2ad3d86681e2fd9edefe8bb2d330c02fe9e74))
+
 ## [1.2.10](https://github.com/withkarann/aifoxx/compare/v1.2.9...v1.2.10) (2026-10-01)
 
 
