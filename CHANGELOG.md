@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.0](https://github.com/withkarann/aifoxx/compare/v1.2.11...v1.3.0) (2026-12-25)
+
+
+### Features
+
+* show that tool reviews are paused until January 2027 ([#594](https://github.com/withkarann/aifoxx/issues/594)) ([4e9e0d8](https://github.com/withkarann/aifoxx/commit/4e9e0d83e53fdb368639cf1adc58dd19be346abb))
+
+
+### Bug Fixes
+
+* **deps:** move to react-router 7 to close the last two advisories ([#598](https://github.com/withkarann/aifoxx/issues/598)) ([09ece31](https://github.com/withkarann/aifoxx/commit/09ece313eb8bdca6834a6b057529c1eabb6a3122))
+
 ## [1.2.11](https://github.com/withkarann/aifoxx/compare/v1.2.10...v1.2.11) (2026-12-25)
 
 
