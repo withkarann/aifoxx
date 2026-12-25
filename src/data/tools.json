@@ -52667,5 +52667,61 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-24",
+    "access_methods": [
+      "Web App"
+    ],
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "compliance_sources": {},
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": false
+    },
+    "id": "1030",
+    "name": "Whisper Web",
+    "slug": "whisper-web",
+    "category": "Audio & Music",
+    "subcategory": "Speech-to-Text",
+    "description": "Whisper Web is a browser AI speech-to-text studio converting audio and video in 100+ languages into timestamped transcripts and SRT/VTT subtitles, with a free tier and no install.",
+    "url": "https://whisperweb.art/",
+    "tags": [
+      "speech-to-text",
+      "audio transcription",
+      "srt subtitles",
+      "vtt",
+      "whisper",
+      "multilingual"
+    ],
+    "pricing": "Freemium",
+    "pricing_detail": {
+      "free_tier": "Free tier available in the browser",
+      "paid_plans": "Paid plans for higher volume",
+      "api_cost": null
+    },
+    "use_cases": [
+      "Generating SRT/VTT subtitles for YouTube, TikTok and online courses",
+      "Transcribing podcasts, interviews and academic lectures",
+      "Converting team meetings and voice memos into searchable notes",
+      "Multilingual video accessibility captions"
+    ],
+    "not_good_for": [
+      "Offline/local-only transcription with no internet",
+      "Live real-time captioning hardware replacement"
+    ],
+    "industries": [
+      "Media",
+      "Education",
+      "Productivity"
+    ]
   }
 ]
