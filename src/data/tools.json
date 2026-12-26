@@ -52667,5 +52667,52 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "1028",
+    "name": "Modelfy 3D",
+    "slug": "modelfy-3d",
+    "category": "Image Generation",
+    "subcategory": "Art Generation",
+    "description": "Modelfy 3D (https://modelfy.art/) is a browser-based AI image-to-3D and text-to-3D generator converting photos or prompts into print-ready STL, GLB, OBJ, and PBR-textured 3D assets.",
+    "url": "https://modelfy.art/",
+    "tags": [
+      "ai 3d model generator",
+      "image to 3d",
+      "text to 3d",
+      "stl export",
+      "glb obj",
+      "3d printing"
+    ],
+    "pricing": "Freemium",
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-24",
+    "access_methods": [
+      "Web App"
+    ],
+    "pricing_detail": {
+      "free_tier": "10 welcome credits, first model free, single-image and text-to-3D at Standard quality, unlimited GLB downloads of completed models, up to 50K polygons. No paid checkout.",
+      "paid_plans": "Pro $15/month (1,000 credits, up to 500K polygons, 4K PBR); Max $39/month (4,000 credits, higher queue priority).",
+      "api_cost": null
+    },
+    "use_cases": [
+      "Photo-to-STL figurines and product prototypes for 3D printing slicers",
+      "Indie game props for Blender, Unity, and Unreal as GLB/OBJ",
+      "Ecommerce 3D product previews for web and AR"
+    ],
+    "logo_url": "https://modelfy.art/logo-96.png",
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "compliance_sources": {},
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": null
+    }
   }
 ]
